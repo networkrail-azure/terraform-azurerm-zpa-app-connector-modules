@@ -5,6 +5,15 @@ examples/**/.terraform/*
 examples/**/.terraform.*
 modules/**/.terraform.*
 
+# Track locks for roots initialized independently by CI and examples.
+!examples/ac/.terraform.lock.hcl
+!examples/base/.terraform.lock.hcl
+!examples/base_ac/.terraform.lock.hcl
+!modules/terraform-zsac-acvm-azure/.terraform.lock.hcl
+!modules/terraform-zsac-bastion-azure/.terraform.lock.hcl
+!modules/terraform-zsac-network-azure/.terraform.lock.hcl
+!modules/terraform-zsac-nsg-azure/.terraform.lock.hcl
+
 # .tfstate files
 *.tfstate
 *.tfstate.*
